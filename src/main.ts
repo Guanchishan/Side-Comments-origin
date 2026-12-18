@@ -7,6 +7,9 @@ import { RangeSetBuilder, SelectionRange, StateEffect } from "@codemirror/state"
 import { generateBinaryHash, generateHash } from "./hash";
 import { CommentFileStore } from "./commentStore";
 
+// Shown in the developer console so you can tell this fork build from the official plugin.
+const FORK_BUILD = "1.0.10-sync.1";
+
 // --- Helper Functions ---
 
 const forceUpdateEffect = StateEffect.define<null>();
@@ -2774,6 +2777,7 @@ export default class SideNote extends Plugin {
     }
 
     async onload() {
+        console.debug(`[SideNote] fork build ${FORK_BUILD}`);
         // Heal orphaned floating windows and stale cross-reload modal references first.
         CommentModal.closeActive();
         await this.loadPluginData();
