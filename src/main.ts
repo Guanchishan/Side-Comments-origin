@@ -9,7 +9,7 @@ import { CommentFileStore, commentKeys } from "./commentStore";
 import { commentRef, findComment, stillOrphaned } from "./commentRef";
 
 // Shown in the developer console so you can tell this fork build from the official plugin.
-const FORK_BUILD = "1.0.10-sync.3";
+const FORK_BUILD = "1.0.10-sync.4";
 
 // --- Helper Functions ---
 
